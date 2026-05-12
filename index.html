@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Only For My Best Friend 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="birthday.css">
+</head>
+<body>
+
+    <!-- Floating particles background -->
+    <div id="particles"></div>
+
+    <!-- Background Music — replace YOUR_AUDIO_FILE.mp3 with your file -->
+    <audio id="bg-music" loop>
+        <source src="audio1.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- ═══════════════════════════════════
+         SECTION 1: LANDING
+    ═══════════════════════════════════ -->
+    <section id="s-landing" class="section active">
+        <div class="card">
+            <div class="sparkle-title">✦</div>
+            <h1 class="heading script">Only For My<br>LOVE</h1>
+            <p class="sub">A little something made just for you, with all my heart 💖</p>
+            <button class="btn pulse" id="btn-start">Open Your Surprise 🎁</button>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════
+         SECTION 2: FUNNY QUESTIONS (1–5)
+    ═══════════════════════════════════ -->
+    <section id="s-questions" class="section">
+        <div class="card">
+            <div class="q-progress">
+                <span id="q-count">1 / 5</span>
+                <div class="q-bar"><div id="q-bar-fill"></div></div>
+            </div>
+            <p class="q-emoji" id="q-emoji">🤔</p>
+            <h2 class="heading" id="q-text">Loading...</h2>
+            <div class="answer-grid" id="answer-grid"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════
+         SECTION 3: WISHES
+    ═══════════════════════════════════ -->
+    <section id="s-wishes" class="section">
+        <div class="card">
+            <p class="wish-num" id="wish-num">✦ 1 of 3 ✦</p>
+            <div class="wish-text" id="wish-text"></div>
+            <button class="btn" id="btn-wish-next">Next ✨</button>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════
+         SECTION 4: MEMORY TRIGGER
+    ═══════════════════════════════════ -->
+    <section id="s-memory-gate" class="section">
+        <div class="card">
+            <div class="sparkle-title">📸</div>
+            <h2 class="heading">Our Memories</h2>
+            <p class="sub">Tap to see something that'll make you smile…</p>
+            <button class="btn pulse" id="btn-open-gallery">See Photos ❤️</button>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════
+         SECTION 5: PHOTO / VIDEO GALLERY
+    ═══════════════════════════════════ -->
+    <section id="s-gallery" class="section">
+        <div class="card gallery-card">
+            <p class="gallery-count" id="gallery-count">1 / 10</p>
+            <div class="gallery-frame" id="gallery-frame">
+                <div class="media-wrap active" id="media-0">
+                    <img src="image1.jpeg" alt="Memory 1" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-1">
+                    <img src="image2.jpeg" alt="Memory 2" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-2">
+                    <img src="image3.jpeg" alt="Memory 3" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-3">
+                    <img src="image4.jpeg" alt="Memory 4" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-4">
+                    <img src="image5.jpeg" alt="Memory 5" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-5">
+                    <img src="image6.jpeg" alt="Memory 6" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-6">
+                    <img src="image7.jpeg" alt="Memory 7" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-7">
+                    <img src="image8.jpeg" alt="Memory 8" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-8">
+                    <img src="image9.jpeg" alt="Memory 9" class="gallery-img">
+                </div>
+                <div class="media-wrap" id="media-9">
+                    <img src="image10.jpeg" alt="Memory 10" class="gallery-img">
+                </div>
+            </div>
+            <div class="gallery-btns">
+                <button class="btn btn-outline" id="btn-prev-photo" disabled>← Prev</button>
+                <button class="btn" id="btn-next-photo">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════
+         SECTION 6: FINAL THANK YOU
+    ═══════════════════════════════════ -->
+    <section id="s-final" class="section">
+        <div class="card final-card">
+            <div class="confetti-burst" id="confetti"></div>
+            <h1 class="heading script big-script" id="final-title">Thank You 💖</h1>
+            <p class="final-sub">For being my person. Every secret, every crazy moment. You make life better just by being in it.</p>
+            <p class="final-note">Forever &amp; Always 🤞🏻💕</p>
+        </div>
+    </section>
+
+    <script src="birthday.js"></script>
+</body>
+</html>
